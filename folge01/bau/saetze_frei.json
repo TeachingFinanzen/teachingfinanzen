@@ -1,0 +1,12 @@
+{
+"01":[["Was passiert, wenn zehntausend Euro fünf Jahre unter deinem Bett liegen?",0,0.95]],
+"02":[["Niemand war dran.",0.2,1.0],["Aber es fehlen fast achtzehnhundert Euro.",0,1.0]],
+"03":[["Der erste Verdächtige: ein Einbrecher.",0.18,1.0],["Nein, denn auf dem Karton liegt dicker Staub.",0,1.0]],
+"04":[["Der zweite Verdächtige: Das bist du.",0.2,1.0],["Auch nicht.",0.15,1.0],["Du hattest den Karton schon lange vergessen.",0,1.0]],
+"05":[["Also zählst du nach.",0.18,1.0],["Zehntausend Euro.",0.18,1.0],["Jeder Schein ist noch da.",0,1.0]],
+"06":[["Dann gehst du einkaufen.",0.18,1.0],["Und dort wartet schon der Kassenbong.",0,1.0]],
+"07":[["Ein Einkauf für hundert Euro kostet fünf Jahre später im Schnitt fast hundertzweiundzwanzig Euro.",0,0.95]],
+"08":[["Für deine zehntausend Euro bekommst du also nur noch so viel wie früher für achttausendzweihundert.",0,0.95]],
+"09":[["Im Haus war nie ein Dieb.",0.28,1.0],["Der Täter heißt Inflation.",0,1.0]],
+"10":[["Und was passiert auf einem Konto ohne Zinsen?",0.25,1.0],["Fehlt dir dort: Ah, weniger?",0.15,1.0],["Beh, genauso viel?",0.15,1.0],["Oder Zeh, mehr?",0,1.0]]
+}

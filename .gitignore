@@ -1,0 +1,6 @@
+node_modules/
+.hyperframes/
+renders/
+__pycache__/
+werkzeuge/piper-venv/
+werkzeuge/stimmen/

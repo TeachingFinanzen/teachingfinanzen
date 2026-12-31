@@ -1,16 +1,15 @@
-## Hi there 👋
+# TeachingFinanzen
 
-<!--
-**TeachingFinanzen/teachingfinanzen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Geldfragen, ehrlich nachgerechnet. Kurze animierte Folgen über Geld im Alltag, mit Rechnung und Quelle.
 
-Here are some ideas to get you started:
+YouTube: https://www.youtube.com/@TeachingFinanzen
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Aufbau
+
+- `videos/` fertige Folgen
+- `folgeNN/` Skript, Sprachaufnahmen und Quelltext je Folge
+- `bibel.md` Stil- und Prüfregeln, `serienplan.md` geplante Folgen, `technik.md` Befehle
+- `marke/` Logo und Banner
+- `einrichten.sh` richtet die Werkzeuge in einer neuen Umgebung ein
+
+Finanzbildung, keine Anlageberatung.
