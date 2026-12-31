@@ -21,7 +21,7 @@ Status "geprüft" heißt: Zahl mit Quelle belegt. Alles andere wird vor dem Bau 
 | 13 | die Packung schrumpft, der Preis aber nicht? | Gleicher Preis. Gleiche Packung. 20 Gramm weg. | Grundpreis je 100 Gramm entlarvt die versteckte Erhöhung | offen: Beispiel Verbraucherzentrale |
 | 14 | du eine Rechnung zweimal vergisst? | Rechnung: 40 Euro. Du: später. Bon: wird länger. | Mahnung, Verzugszinsen, Inkasso als Kette | offen: Verzugszins laut BGB |
 | 15 | du in Raten kaufst, weil 0 Prozent dransteht? | Null Prozent. Zwölf Raten. Ein Haken. | Null Prozent sind nicht immer null Kosten | offen: Bedingungen prüfen |
-| 16 | dein Arbeitgeber dir 100 Euro mehr gibt? | 100 Euro mehr. Auf dem Konto: weniger. | Von brutto zu netto, Schritt für Schritt | offen: Rechner und Steuerjahr nennen |
+| 16 | dein Arbeitgeber dir 100 Euro mehr gibt? | 100 Euro mehr Gehalt. Wo ist der Rest? | Von brutto zu netto, Schritt für Schritt | offen: Rechner und Steuerjahr nennen |
 | 17 | du dein Geld bar statt mit Karte ausgibst? | Schein weg: tut weh. Karte weg: piep. | Bezahlgefühl, nur mit belegter Studie | offen: Studie suchen |
 | 18 | die Zinsen nur einen Prozentpunkt steigen? | Ein Prozentpunkt. Klingt klein. Kostet ein Auto. | Wirkung bei einem Hauskredit, Beispielrechnung | Rechnung mit Annahme |
 | 19 | du die Kaution für deine Wohnung zurückwillst? | Drei Mieten. Drei Jahre weg. Kommt was dazu? | Kautionszinsen und Grenzen laut Gesetz | offen: BGB § 551 |
