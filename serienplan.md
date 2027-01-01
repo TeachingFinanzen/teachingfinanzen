@@ -7,7 +7,7 @@ Status "geprüft" heißt: Zahl mit Quelle belegt. Alles andere wird vor dem Bau 
 | # | Was passiert, wenn … | Arbeitstitel | Kernidee und Auflösung | Zahlen |
 |---|---|---|---|---|
 | 1 | du 10.000 € fünf Jahre unters Bett legst? | 10.000 € unterm Bett. Niemand war dran. 1.797 € fehlen. | Kein Dieb, sondern Inflation: Die Scheine sind noch da, die Kaufkraft nicht | geprüft (Destatis, VPI 2020 bis 2025) |
-| 2 | du ein Jahr lang 1.000 € im Dispo bleibst? | Konto: minus 1.000. Jeden Tag kommt Bon vorbei. | Tageszinsen ticken sichtbar mit | offen: aktueller Dispozins |
+| 2 | du ein Jahr lang 1.000 € im Dispo bleibst? | Konto: minus 1.000. Und dann klingelt es. | Bon zieht ein und kassiert jeden Tag 27 Cent, nach einem Jahr 96,90 € | geprüft (Bundesbank, Oktober 2026) |
 | 3 | du alle Abos ein Jahr lang vergisst? | Probemonat. Gratis. Drei Jahre her. | Kleine Beträge stapeln sich zum großen | offen: Beispielpreise |
 | 4 | du das Handy "für 1 €" nimmst? | Handy: 1 Euro. Bon: 1,40 Meter. | Gesamtkosten Vertrag gegen Einzelkauf | offen: reales Beispiel |
 | 5 | du mit 20 statt mit 30 anfängst zu sparen? | Zehn Jahre später dran. Gleicher Betrag. | Zinseszins, mit klar genannter Annahme statt Versprechen | Rechnung mit Annahme |
