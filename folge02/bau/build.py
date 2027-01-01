@@ -18,7 +18,7 @@ CAP={1:[(4,'<i>Im Minus.</i>'),(3,'Und du schaust'),(3,'lieber <b>nicht hin.</b>
 7:[(3,'Nach einem<br><b>Jahr</b>'),(2,'<i>so viel!</i>'),(5,'Und deine<br><i>Schulden?</i>'),(3,'Die sind alle'),(2,'<i>noch da.</i>')],
 8:[(3,'Jetzt drehen wir'),(2,'es <b>um.</b>'),(4,'Mit Geld <b>im Plus</b>'),(2,'bekommst du'),(2,'im Schnitt'),(5,'nur <b>so viel</b><br>im Jahr.')],
 9:[(4,'Das <i>Minus</i><br>kostet also'),(2,'fast <i>18-mal</i>'),(2,'so viel,'),(4,'wie das <b>Plus</b><br>bringt.')],
-10:[(4,'Und bei <i>3.000 €</i>'),(2,'im Minus?'),(3,'Kostet ein Tag'),(2,'<b>A:</b> 27 Cent'),(2,'<b>B:</b> 53 Cent'),(4,'oder <b>C:</b><br>80 Cent?')],
+10:[(4,'Und bei <i>3.500 €</i>'),(2,'im Minus?'),(3,'Kostet ein Tag'),(2,'<b>A:</b> 40 Cent'),(2,'<b>B:</b> 67 Cent'),(4,'oder <b>C:</b><br>93 Cent?')],
 11:[(3,'Schreib<br>deinen <b>Tipp</b>'),(3,'in die<br><b>Kommentare.</b>')]}
 caps=[]
 for i,l in CAP.items():
@@ -111,7 +111,7 @@ def handy(p,oben=False):
     zeilen=''.join(f'<circle cx="-142" cy="{y}" r="22" fill="#33465E"/><rect x="-104" y="{y-16}" width="{a}" height="12" rx="6" fill="#6F8BAC"/><rect x="-104" y="{y+6}" width="{a*.6:.0f}" height="10" rx="5" fill="#3F536C"/><rect x="{168-b}" y="{y-7}" width="{b}" height="14" rx="7" fill="#9DB4CC"/>' for y,a,b in [(100,130,70),(176,100,54),(252,150,82),(328,90,60)])
     return f'''<g id="{p}vorn"><rect x="-205" y="-420" width="410" height="850" rx="54" fill="#0A0D12" stroke="#9DB4CC" stroke-width="7"/><rect x="-186" y="-400" width="372" height="810" rx="38" fill="#16202E"/><rect x="-186" y="-400" width="372" height="330" rx="38" fill="#1D2C40"/><rect x="-50" y="-384" width="100" height="22" rx="11" fill="#0A0D12"/>
 {'' if oben else '<text x="-156" y="-286" class="in" font-size="36" fill="#DCE8F4">Mein Konto</text>'}<circle cx="138" cy="-298" r="22" fill="#33465E"/><circle cx="138" cy="-304" r="7" fill="#9DB4CC"/><path d="M124 -286q14 -14 28 0" stroke="#9DB4CC" stroke-width="6" fill="none"/>
-<text x="-156" y="{-286 if oben else -214}" class="in" font-size="{38 if oben else 34}" fill="#9DB4CC">Kontostand</text><text x="-160" y="{-180 if oben else -134}" class="ab" font-size="50" fill="{ROT}" letter-spacing="-1">-1.000,00 €</text>
+<text x="-156" y="{-286 if oben else -214}" class="in" font-size="{38 if oben else 34}" fill="#9DB4CC">Kontostand</text><text x="-160" y="{-180 if oben else -134}" class="ab" font-size="50" fill="{ROT}" letter-spacing="-1">-1.500,00 €</text>
 <rect x="-160" y="-46" width="150" height="62" rx="31" fill="#33465E"/><rect x="10" y="-46" width="150" height="62" rx="31" fill="#33465E"/><path d="M-120 -15h70M50 -15h70" stroke="#9DB4CC" stroke-width="10" stroke-linecap="round"/>{zeilen}</g>'''
 def rueck(p): return f'''<g id="{p}rueck"><rect x="-205" y="-420" width="410" height="850" rx="54" fill="#33435A" stroke="#9DB4CC" stroke-width="7"/><path d="M-205 250 L205 -150 V376 Q205 430 151 430 H-151 Q-205 430 -205 376Z" fill="#3A4C66"/><rect x="-170" y="-386" width="150" height="160" rx="36" fill="#243244"/><circle cx="-124" cy="-340" r="26" fill="#0A0D12" stroke="#6F8BAC" stroke-width="5"/><circle cx="-66" cy="-274" r="26" fill="#0A0D12" stroke="#6F8BAC" stroke-width="5"/><circle cx="-60" cy="-342" r="10" fill="#DCE8F4"/></g>'''
 def arm(): return f'<path d="M40 420 Q60 620 90 1100 H420 Q380 700 330 440Z" fill="#48607C"/><path d="M150 560L190 1100M260 540L330 1100" stroke="#5C7695" stroke-width="14"/><path d="M20 300 Q10 470 70 530 H330 Q352 420 300 250Z" fill="{HAUT}"/><rect x="28" y="500" width="330" height="74" rx="24" fill="#6F8BAC"/>'
@@ -133,13 +133,13 @@ fass=f'''<g id="fass"><rect x="-20" y="690" width="1120" height="3300" fill="#22
 <path d="M985 700V1920" stroke="#4D607A" stroke-width="26"/><path d="M965 900h40M965 1300h40M965 1700h40" stroke="#6F8BAC" stroke-width="12"/>
 <g id="oben"><rect x="86" y="716" width="398" height="650" rx="10" fill="#8CA0B8"/><rect x="104" y="734" width="362" height="614" fill="#131C29"/><rect x="104" y="734" width="362" height="614" fill="url(#rotglut)"/>
 <rect x="510" y="716" width="298" height="650" rx="10" fill="#F4FAFE"/><rect x="528" y="734" width="262" height="614" fill="#BDE4FB"/><rect x="528" y="1040" width="262" height="308" fill="#AEDBF7"/>
-<text x="285" y="784" text-anchor="middle" class="in" font-size="36" fill="#DCE8F4">Minus kostet</text><text x="285" y="852" text-anchor="middle" class="ab" font-size="66" fill="{ROT}">96,90 €</text>
-<text x="659" y="784" text-anchor="middle" class="in" font-size="36" fill="{INK}">Plus bringt</text><text x="659" y="852" text-anchor="middle" class="ab" font-size="60" fill="#0F5F98">5,40 €</text>
+<text x="285" y="784" text-anchor="middle" class="in" font-size="36" fill="#DCE8F4">Minus kostet</text><text x="285" y="852" text-anchor="middle" class="ab" font-size="66" fill="{ROT}">145,35 €</text>
+<text x="659" y="784" text-anchor="middle" class="in" font-size="36" fill="{INK}">Plus bringt</text><text x="659" y="852" text-anchor="middle" class="ab" font-size="60" fill="#0F5F98">8,10 €</text>
 <g id="turm">{turm}</g><g id="bon3"></g><g id="blaus">{scheibe(659,1330,"#1E88D2","#0F5F98",150)}</g></g>
 <rect x="66" y="1348" width="438" height="34" rx="8" fill="#6F8BAC"/><rect x="494" y="1348" width="330" height="34" rx="8" fill="#6F8BAC"/><path d="M66 1352 q110 -30 219 0 t219 0Z M494 1352 q80 -26 165 0 t165 0Z" fill="#DCE8F4"/>{fenster2}
 <g transform="translate(0 1920)"><rect x="836" y="760" width="300" height="960" fill="#8CA0B8"/><rect x="862" y="786" width="300" height="934" fill="#33465E"/><rect x="890" y="820" width="220" height="330" fill="#8FC9EC" opacity=".45"/><path d="M790 740 H1100 V700 H770Z" fill="#4D607A"/><path d="M768 704 q80 -34 170 0 t170 0Z" fill="#DCE8F4"/>
 <rect x="84" y="690" width="724" height="572" rx="26" fill="#0B0F15" opacity=".5"/><rect x="84" y="680" width="724" height="572" rx="26" fill="#6F8BAC"/><rect x="98" y="694" width="696" height="544" rx="18" fill="#5C7695"/>
-{taste('A',716,'27 Cent')}{taste('B',890,'53 Cent')}{taste('C',1064,'80 Cent')}
+{taste('A',716,'40 Cent')}{taste('B',890,'67 Cent')}{taste('C',1064,'93 Cent')}
 {''.join(f'<rect x="{x}" y="1330" width="216" height="250" rx="12" fill="#48607C"/><rect x="{x+30}" y="1364" width="156" height="20" rx="10" fill="{INK}"/><rect x="{x+50}" y="1420" width="116" height="34" rx="6" fill="#8CA0B8"/><circle cx="{x+108}" cy="1510" r="12" fill="{INK}"/>' for x in (100,338,576))}<path d="M640 1374 l96 -60 l30 44 l-96 24Z" fill="{PAP}"/>
 <rect x="-20" y="1716" width="1120" height="300" fill="#3A4A60"/><path d="M-20 1722 q140 -40 280 0 t280 0 t280 0 t280 0 V1752H-20Z" fill="#DCE8F4"/><path d="M0 1830H1080" stroke="#2B394B" stroke-width="6"/><g transform="translate(700 1738) scale(1.1)">{koffer('koffer3')}</g><g id="bon4"></g></g></g>'''
 schnee=''.join(f'<circle class="flocke" r="{R.choice([3,4,5,6])}" fill="#DCE8F4" opacity="{R.choice([.35,.5,.7])}"/>' for _ in range(34))
@@ -153,7 +153,7 @@ defs=f'''<defs><linearGradient id="nacht" x1="0" x2="0" y1="0" y2="1"><stop offs
 bild=f'''<div class="clip szene" id="buehne" data-start="0" data-duration="{D}" data-track-index="1"><svg viewBox="0 0 1080 1920">{defs}
 <g id="hn">{himmel_nacht()}</g><g id="ht"><rect width="1080" height="1920" fill="url(#tag)"/><circle cx="880" cy="1660" r="90" fill="#FFFFFF" opacity=".5"/><circle cx="880" cy="1660" r="62" fill="#FFFFFF"/>{wolke(250,1700,1.1)}{wolke(700,1830,1.3)}{wolke(60,1860,.9)}{wolke(960,1560,.7)}</g><g id="schnee">{schnee}</g>
 <g id="haus">{haus}</g><rect id="dunkel" width="1080" height="1920" fill="#05080D"/><g id="tagfig"><g id="bon2"></g>{offen}{''.join(coin('p%d'%k,'1',34,'#1E88D2','pcoin') for k in range(5))}</g>
-{''.join([coin('c0','20',42),coin('c1','5',34),coin('c2','2',28)])}{gebend}{fass}<rect id="kopfv" width="1080" height="720" fill="url(#kopfg)"/><g id="blase"><path d="M150 1292 H660 Q692 1292 692 1324 V1434 Q692 1466 660 1466 H270 L206 1524 L214 1466 H150 Q118 1466 118 1434 V1324 Q118 1292 150 1292Z" fill="{PAP}" stroke="{INK}" stroke-width="7" stroke-linejoin="round"/><circle cx="196" cy="1379" r="44" fill="#1E88D2"/><circle cx="196" cy="1366" r="15" fill="{PAP}"/><path d="M168 1404 Q196 1376 224 1404" fill="{PAP}"/><text x="262" y="1398" class="ab" font-size="56" fill="{INK}">Mein Tipp:</text><rect id="strich" x="612" y="1346" width="9" height="64" rx="3" fill="#1E88D2"/></g>{handyhand}{handy2}</svg></div>'''
+{''.join([coin('c0','20',42),coin('c1','10',33),coin('c2','10',33)])}{gebend}{fass}<rect id="kopfv" width="1080" height="720" fill="url(#kopfg)"/><g id="blase"><path d="M150 1292 H660 Q692 1292 692 1324 V1434 Q692 1466 660 1466 H270 L206 1524 L214 1466 H150 Q118 1466 118 1434 V1324 Q118 1292 150 1292Z" fill="{PAP}" stroke="{INK}" stroke-width="7" stroke-linejoin="round"/><circle cx="196" cy="1379" r="44" fill="#1E88D2"/><circle cx="196" cy="1366" r="15" fill="{PAP}"/><path d="M168 1404 Q196 1376 224 1404" fill="{PAP}"/><text x="262" y="1398" class="ab" font-size="56" fill="{INK}">Mein Tipp:</text><rect id="strich" x="612" y="1346" width="9" height="64" rx="3" fill="#1E88D2"/></g>{handyhand}{handy2}</svg></div>'''
 CSS=f'''*{{margin:0;padding:0;box-sizing:border-box}}
 html,body{{width:1080px;height:1920px;overflow:hidden;background:{INK}}}
 #root{{position:relative;width:1080px;height:1920px;overflow:hidden;background:{INK};font-family:"Inter"}}
@@ -180,7 +180,7 @@ open('../index.html','w').write(f'''<!doctype html>
 </style></head><body>
 <div id="root" data-composition-id="main" data-start="0" data-duration="{D}" data-width="1080" data-height="1920">
 {bild}
-<div id="hud" class="clip" data-start="0" data-duration="{D}" data-track-index="10"><div id="hudlabel">Kontostand</div><div id="hudwert">-1.000 €</div></div>
+<div id="hud" class="clip" data-start="0" data-duration="{D}" data-track-index="10"><div id="hudlabel">Kontostand</div><div id="hudwert">-1.500 €</div></div>
 {C}{A}</div>
 <script>
 {js}
@@ -195,7 +195,7 @@ open('/tmp/thumb2/index.html','w').write(f'''<!doctype html><html lang="de" data
 <rect width="1080" height="1920" fill="#16202E"/>{''.join(f'<rect x="{x}" width="60" height="1920" fill="#1B2737"/>' for x in range(0,1080,120))}
 <rect x="40" y="590" width="1000" height="1400" fill="#8CA0B8"/><rect x="100" y="650" width="880" height="1300" fill="url(#licht)"/><path d="M100 650 L-60 560 V2000 L100 1930Z" fill="#48607C"/><path d="M70 1240v110" stroke="#DCE8F4" stroke-width="22" stroke-linecap="round"/>
 <g id="bt"></g>
-<text x="540" y="275" text-anchor="middle" class="ab" font-size="176" fill="{ROT}" letter-spacing="-3">MINUS</text><text x="540" y="475" text-anchor="middle" class="ab" font-size="206" fill="{ROT}" letter-spacing="-6">1.000 €</text>
+<text x="540" y="275" text-anchor="middle" class="ab" font-size="176" fill="{ROT}" letter-spacing="-3">MINUS</text><text x="540" y="475" text-anchor="middle" class="ab" font-size="206" fill="{ROT}" letter-spacing="-6">1.500 €</text>
 </svg></div></div><script>{bonjs}
 const B=macheBon("bt");B.zeichne(Object.assign({{}},NEUTRAL,M.triumph,{{x:540,y:2300,w:660,L:1420,ax1:-40,ay1:90,ax2:40,ay2:90,tilt:-3}}),0.5);
 window.__timelines={{main:gsap.timeline({{paused:true}})}};window.__timelines.main.to("#bt",{{opacity:1,duration:1}},0);</script></body></html>''')

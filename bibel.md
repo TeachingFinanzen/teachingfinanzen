@@ -67,3 +67,7 @@ Werkzeug: `folge02/bau/pausen.py` setzt die Pausen nach der Aufnahme. Danach imm
 ## Schluss
 
 Nach der A/B/C-Frage folgt immer ein gesprochener Satz wie „Schreib deinen Tipp in die Kommentare.“, mit sichtbarer Kommentarblase. Die Auflösung wird im Video nicht verraten.
+
+## Immer andere Zahlen
+
+Jede Folge nutzt soweit möglich andere Ausgangsbeträge, Ergebnisse und Antwortwerte als alle früheren. Vor dem Skript die Liste „Schon benutzte Beträge“ in `serienplan.md` lesen, danach ergänzen. Auch der richtige Buchstabe wechselt. Ausnahme: amtliche Werte wie Zinssätze oder Freigrenzen bleiben, wie sie sind.

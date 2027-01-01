@@ -1,13 +1,13 @@
 {
-"01":[["Tausend Euro im Minus.",0.16,0.98],["Und du schaust lieber nicht hin.",0,0.98]],
+"01":[["Fünfzehnhundert Euro im Minus.",0.16,0.98],["Und du schaust lieber nicht hin.",0,0.98]],
 "02":[["Da klingelt es.",0.3,0.98],["Vor der Tür steht der Kassenbong.",0.2,0.98],["Ab heute wohnt er bei dir.",0,0.98]],
-"03":[["Er will nur siebenundzwanzig Cent pro Tag.",0.2,0.98],["Das klingt harmlos.",0,0.98]],
+"03":[["Er will nur vierzig Cent pro Tag.",0.2,0.98],["Das klingt harmlos.",0,0.98]],
 "04":[["Also setzt er sich auf dein Sofa.",0.22,0.98],["Und er bleibt.",0,1.0]],
-"05":[["Nach einem Monat hat er rund acht Euro.",0,0.97]],
-"06":[["Nach einem halben Jahr sind es achtundvierzig.",0,0.97]],
-"07":[["Nach einem Jahr siebenundneunzig Euro.",0.3,0.97],["Und deine tausend Euro Schulden?",0.28,0.98],["Die sind alle noch da.",0,1.0]],
-"08":[["Jetzt drehen wir es um.",0.25,0.98],["Tausend Euro im Plus bringen dir im Schnitt gut fünf Euro im Jahr.",0,0.96]],
+"05":[["Nach einem Monat hat er rund zwölf Euro.",0,0.97]],
+"06":[["Nach einem halben Jahr sind es dreiundsiebzig.",0,0.97]],
+"07":[["Nach einem Jahr hundertfünfundvierzig Euro.",0.3,0.97],["Und deine fünfzehnhundert Euro Schulden?",0.28,0.98],["Die sind alle noch da.",0,1.0]],
+"08":[["Jetzt drehen wir es um.",0.25,0.98],["Fünfzehnhundert Euro im Plus bringen dir im Schnitt gut acht Euro im Jahr.",0,0.96]],
 "09":[["Das Minus kostet also fast achtzehnmal so viel, wie das Plus bringt.",0,0.96]],
-"10":[["Und bei dreitausend Euro im Minus?",0.25,0.98],["Kostet ein Tag Ah, siebenundzwanzig,",0.15,0.98],["Beh, dreiundfünfzig,",0.15,0.98],["oder Zeh, achtzig Cent?",0,0.98]],
+"10":[["Und bei dreitausendfünfhundert Euro im Minus?",0.25,0.98],["Kostet ein Tag,",0.24,0.98],["Ah, vierzig,",0.3,0.98],["Beh, siebenundsechzig,",0.15,0.98],["oder Zeh, dreiundneunzig Cent?",0,0.98]],
 "11":[["Schreib deinen Tipp in die Kommentare.",0,0.98]]
 }

@@ -51,7 +51,7 @@ whoosh(V['9']-.3,.5,.06)
 for i in range(18): bums(w(9,1)+(w(9,6)-w(9,1))*i/17+.11,.022+.001*i,230+i*12)
 bums(we(9,11)+.03,.07,90); whoosh(V['10']-.25,.5,.06)
 # 10 drei Klingeltöne, vor dem Buchstaben und leise
-for k,f in ((9,1047),(11,1175),(14,1320)): glocke(w(10,k)-(.25 if k==9 else .4),f,.028,.3)
+for k,f in ((9,1047),(11,1175),(14,1320)): glocke(w(10,k)-(.25 if k==9 else .4),f,.014,.25)
 papier(V['11']-.05,.12,.05); f0=T['f0']
 for i,f in enumerate((1047,1175,1320)): glocke(f0+.1+i*.35,f,.06,.6)
 glocke(f0+1.3,1320,.04,.35); glocke(f0+1.47,1047,.045,.55)

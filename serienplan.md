@@ -7,13 +7,13 @@ Status "geprüft" heißt: Zahl mit Quelle belegt. Alles andere wird vor dem Bau 
 | # | Was passiert, wenn … | Arbeitstitel | Kernidee und Auflösung | Zahlen |
 |---|---|---|---|---|
 | 1 | du 10.000 € fünf Jahre unters Bett legst? | 10.000 € unterm Bett. Niemand war dran. 1.797 € fehlen. | Kein Dieb, sondern Inflation: Die Scheine sind noch da, die Kaufkraft nicht | geprüft (Destatis, VPI 2020 bis 2025) |
-| 2 | du ein Jahr lang 1.000 € im Dispo bleibst? | Konto: minus 1.000. Und dann klingelt es. | Bon zieht ein und kassiert jeden Tag 27 Cent, nach einem Jahr 96,90 € | geprüft (Bundesbank, Oktober 2026) |
+| 2 | du ein Jahr lang 1.500 € im Dispo bleibst? | Konto: minus 1.500. Und dann klingelt es. | Bon zieht ein und kassiert jeden Tag 40 Cent, nach einem Jahr 145,35 € | geprüft (Bundesbank, Oktober 2026) |
 | 3 | du alle Abos ein Jahr lang vergisst? | Probemonat. Gratis. Drei Jahre her. | Kleine Beträge stapeln sich zum großen | offen: Beispielpreise |
 | 4 | du das Handy "für 1 €" nimmst? | Handy: 1 Euro. Bon: 1,40 Meter. | Gesamtkosten Vertrag gegen Einzelkauf | offen: reales Beispiel |
 | 5 | du mit 20 statt mit 30 anfängst zu sparen? | Zehn Jahre später dran. Gleicher Betrag. | Zinseszins, mit klar genannter Annahme statt Versprechen | Rechnung mit Annahme |
 | 6 | du beim Tanken immer zur falschen Uhrzeit kommst? | Morgens getankt. Abends geärgert. | Preisspanne im Tagesverlauf | offen: Bundeskartellamt |
 | 7 | deine Gehaltserhöhung kleiner ist als die Inflation? | Mehr Gehalt. Weniger im Wagen. | Nominal gegen real | offen: aktuelle Daten |
-| 8 | du nur die Mindestrate zahlst? | 1.000 € gekauft. Rate: klein. Ende: nie. | Restschuld schrumpft kaum | offen: üblicher Zinssatz |
+| 8 | du nur die Mindestrate zahlst? | 680 € gekauft. Rate: klein. Ende: nie. | Restschuld schrumpft kaum | offen: üblicher Zinssatz |
 | 9 | deine Bank pleitegeht? | Bank zu. Konto weg? | Einlagensicherung einfach erklärt | offen: Grenze und Frist prüfen |
 | 10 | du 40 Jahre lang Lotto spielst, statt zu sparen? | 40 Jahre Lotto. Kontostand am Ende. | Einsatz gegen Gewinnchance | offen: Preis und Chance |
 | 11 | du jeden Tag einen Kaffee unterwegs kaufst? | Ein Kaffee. Jeden Tag. Bon braucht mehr Papier. | Jahressumme, ohne den Kaffee schlechtzureden: Was ist er dir wert? | offen: Beispielpreis, sonst Annahme |
@@ -56,3 +56,8 @@ Grenze: höchstens 20 Veröffentlichungen je Kalendermonat (Gratis-Tarif des Pla
 ## Später prüfen
 
 - Englische Fassung auf einem eigenen zweiten Kanal, nicht gemischt mit dem deutschen. Erst wenn ein Short mit weltweit passendem Thema gut läuft (z. B. Folge 13 oder 28). Entscheidung frühestens nach der Auswertung am 17. Januar 2027.
+
+## Schon benutzte Beträge (nicht wiederholen)
+
+- Folge 1: 10.000 €, 8.203 €, 1.797 €
+- Folge 2: 1.500 €, 3.500 €, 0,40 €, 11,95 €, 72,68 €, 145,35 €, 8,10 €; Antworten 40, 67, 93 Cent; Lösung C

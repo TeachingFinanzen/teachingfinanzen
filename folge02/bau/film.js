@@ -188,19 +188,19 @@ const BL = "#8FD3FF", RO = "#FF4D4D", setT = (e, s) => { if (e.textContent !== s
 const he = TK.hell;
 function hud(t) {
   let l, s, f = RO;
-  if (t < k0 + 0.3) { l = "Kontostand"; s = "-1.000 €"; }
+  if (t < k0 + 0.3) { l = "Kontostand"; s = "-1.500 €"; }
   else if (t < W(3, 3) + 0.4) { l = "Tag 1: Bon bekommt"; s = "0,00 €"; f = "#DCE8F4"; }
-  else if (t < W(4, 0) + 0.3) { l = "Kosten pro Tag"; s = zahl([0.2, 0.25, 0.27][Math.min(2, Math.floor((t - W(3, 3) - 0.4) / 0.3))], 2); }
-  else if (t < r0 + 0.2) { const n = Math.floor(tag.n); l = "Tag " + n; s = zahl(n * 96.9 / 365, 2); }
-  else if (t < h0 + 0.2) { l = "Nach 1 Monat"; s = zahl(lauf(t, r0 + 0.2, W(5, 7), 7.7, 7.96), 2); }
-  else if (t < g0 + 0.1) { l = "Nach 6 Monaten"; s = zahl(lauf(t, h0 + 0.3, W(6, 6) + 0.3, 7.96, 48.45), 2); }
-  else if (t < W(7, 6)) { l = "Nach 12 Monaten"; s = zahl(lauf(t, g0 + 0.2, W(7, 3) + 0.8, 48.45, 96.9), 2); }
-  else if (t < he[0]) { l = "Kontostand, weiterhin"; s = "-1.000 €"; }
-  else if (t < W(8, 9)) { l = "Kontostand"; s = "+1.000 €"; f = "#0F5F98"; }
-  else if (t < he[1]) { l = "Zinsen in 12 Monaten"; s = "+" + zahl(lauf(t, W(8, 9), W(8, 14), 0, 5.4), 2); f = "#0F5F98"; }
-  else if (t < q0 + 0.3) { l = "96,90 € : 5,40 € ="; s = "× " + lauf(t, ta, te, 1, 17.9).toFixed(1).replace(".", ","); }
+  else if (t < W(4, 0) + 0.3) { l = "Kosten pro Tag"; s = zahl([0.2, 0.3, 0.4][Math.min(2, Math.floor((t - W(3, 3) - 0.4) / 0.3))], 2); }
+  else if (t < r0 + 0.2) { const n = Math.floor(tag.n); l = "Tag " + n; s = zahl(n * 145.35 / 365, 2); }
+  else if (t < h0 + 0.2) { l = "Nach 1 Monat"; s = zahl(lauf(t, r0 + 0.2, W(5, 7), 11.55, 11.95), 2); }
+  else if (t < g0 + 0.1) { l = "Nach 6 Monaten"; s = zahl(lauf(t, h0 + 0.3, W(6, 6) + 0.3, 11.95, 72.68), 2); }
+  else if (t < W(7, 6)) { l = "Nach 12 Monaten"; s = zahl(lauf(t, g0 + 0.2, W(7, 3) + 0.8, 72.68, 145.35), 2); }
+  else if (t < he[0]) { l = "Kontostand, weiterhin"; s = "-1.500 €"; }
+  else if (t < W(8, 9)) { l = "Kontostand"; s = "+1.500 €"; f = "#0F5F98"; }
+  else if (t < he[1]) { l = "Zinsen in 12 Monaten"; s = "+" + zahl(lauf(t, W(8, 9), W(8, 14), 0, 8.1), 2); f = "#0F5F98"; }
+  else if (t < q0 + 0.3) { l = "145,35 € : 8,10 € ="; s = "× " + lauf(t, ta, te, 1, 17.9).toFixed(1).replace(".", ","); }
   else if (t < W(10, 6)) { l = "Kosten pro Tag"; s = "? Cent"; }
-  else { l = "3.000 € im Minus kosten pro Tag"; s = "? Cent"; }
+  else { l = "3.500 € im Minus kosten pro Tag"; s = "? Cent"; }
   setT(hl, l); setT(hw, s); hw.style.color = f; hl.style.color = t >= he[0] && t < he[1] ? "#24384C" : "#C6D3E1";
 }
 function bildzustand(t) {
