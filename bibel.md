@@ -6,7 +6,7 @@ Versprechen: „Was wäre, wenn …“ mit deinem Geld. Eine Szene, eine echte R
 
 ## Format
 - Shorts 1080x1920, 30 fps, 30 bis 45 Sekunden (eigene Festlegung, Länge der Vorbild-Shorts ist nicht belegt).
-- Später 16:9 mit 8 bis 12 Minuten, Kapitel alle 45 bis 65 Sekunden.
+- Später 16:9 mit etwa 3 Minuten.
 
 ## Figur und Welt
 - **Du**: nie als Gesicht, nur Hände, Zimmer, Handy, Einkaufswagen.
@@ -46,3 +46,8 @@ Ein Motiv, ein Eurobetrag, höchstens 4 Wörter, genau ein rotes Element.
 - Keine Verkürzungen wie „unterm“, keine gesprochenen Jahreszahlen, höchstens ein langes Zahlwort pro Satz.
 - Sprechtempo normal, nicht künstlich beschleunigt.
 - Jeder Satz wird per Spracherkennung gegengeprüft (bau/wahl.py). Was sie falsch versteht, wird umformuliert.
+
+## Gefühl und Mimik (ab Folge 2)
+- Jede Folge beginnt bei einem Gefühl, das jeder mit Geld kennt: Stress, Scham, Ärger, Erleichterung.
+- Bon zeigt deutliche Mimik: genervt, mitleidig, ertappt, triumphierend.
+- Vorschaubild: 2 bis 3 große Wörter, ein Gesicht mit klarem Ausdruck, wenige Farben.

@@ -39,7 +39,7 @@ Status "geprüft" heißt: Zahl mit Quelle belegt. Alles andere wird vor dem Bau 
 
 ## Lange Videos (16:9) als zweite Schiene
 
-Erst wenn 5 bis 10 Shorts Daten geliefert haben. Dann wird das stärkste Thema zur 8- bis 12-Minuten-Folge. Folge 1, 2 und 9 tragen inhaltlich am ehesten so weit.
+Erst wenn 5 bis 10 Shorts Daten geliefert haben. Dann wird das stärkste Thema zur Folge mit etwa 3 Minuten im Querformat. Folge 1, 2 und 9 tragen inhaltlich am ehesten so weit.
 
 ## Grenzen
 
@@ -52,3 +52,7 @@ Erst wenn 5 bis 10 Shorts Daten geliefert haben. Dann wird das stärkste Thema z
 2. Ab etwa 18. Januar: jeden 2. Tag ein Short, wenn Verbrauch und Qualität stimmen. Umstellung nur nach Rücksprache.
 3. Ende Januar: erstes langes Video zum stärksten Short-Thema, danach eins pro Woche.
 Grenze: höchstens 20 Veröffentlichungen je Kalendermonat (Gratis-Tarif des Planungstools).
+
+## Später prüfen
+
+- Englische Fassung auf einem eigenen zweiten Kanal, nicht gemischt mit dem deutschen. Erst wenn ein Short mit weltweit passendem Thema gut läuft (z. B. Folge 13 oder 28). Entscheidung frühestens nach der Auswertung am 17. Januar 2027.
