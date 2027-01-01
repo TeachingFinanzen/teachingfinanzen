@@ -1,7 +1,7 @@
 """Folge 2: baut index.html (und das Vorschaubild-Projekt) aus zeiten.json, film.js und bon.js."""
 import json, math, random, os, shutil
 Z=json.load(open('zeiten.json'))
-GAP={1:.42,2:.3,3:.35,4:.4,5:.35,6:.35,7:.45,8:.35,9:.4}
+GAP={1:.5,2:.5,3:.5,4:.55,5:.55,6:.55,7:.7,8:.6,9:.6}
 V={};t=.1
 for i in range(1,11):
     V[i]=round(t,3); t+=Z[f'{i:02d}']['dauer']+GAP.get(i,0)

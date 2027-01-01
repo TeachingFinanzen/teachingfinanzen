@@ -51,3 +51,15 @@ Ein Motiv, ein Eurobetrag, höchstens 4 Wörter, genau ein rotes Element.
 - Jede Folge beginnt bei einem Gefühl, das jeder mit Geld kennt: Stress, Scham, Ärger, Erleichterung.
 - Bon zeigt deutliche Mimik: genervt, mitleidig, ertappt, triumphierend.
 - Vorschaubild: 2 bis 3 große Wörter, ein Gesicht mit klarem Ausdruck, wenige Farben.
+
+## Sprechpausen
+
+Pausen folgen dem Sinn, nicht dem Zufall der Stimme. Richtwerte (Stille in der Tonspur):
+
+- Komma oder Sinnschritt im Satz: 0,15 bis 0,2 s
+- Satzende: 0,45 bis 0,6 s, im Einstieg etwas knapper (ab 0,35 s)
+- Vor einer Pointe oder nach einer Frage: 0,55 bis 0,7 s
+- Antworten A, B, C: zwischen den Antworten 0,5 s, zwischen Buchstabe und Zahl nur 0,2 s
+- Nie mitten in einem Laut schneiden. Geräusche liegen in der Pause, nicht auf dem Wort.
+
+Werkzeug: `folge02/bau/pausen.py` setzt die Pausen nach der Aufnahme. Danach immer messen (silencedetect) und per Spracherkennung gegenprüfen.
