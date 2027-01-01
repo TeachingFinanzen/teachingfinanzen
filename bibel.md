@@ -32,6 +32,8 @@ Mindestens alle 3 Sekunden ändert sich das Bild deutlich.
 ## Titel-Formel
 **Lage. Zahl. Störung.** 6 bis 12 Wörter, höchstens ein Emoji. Fachwörter nie im Titel.
 
+Ab Folge 3: Hinter dem Titel stehen immer genau zwei passende Hashtags, einer zum Thema und `#finanzen`, zum Beispiel `#abo #finanzen`. Die Hashtags zählen nicht zu den 6 bis 12 Wörtern, der ganze Titel bleibt unter 100 Zeichen. Die Hashtags am Ende der Beschreibung bleiben zusätzlich.
+
 ## Thumbnail
 Ein Motiv, ein Eurobetrag, höchstens 4 Wörter, genau ein rotes Element.
 
