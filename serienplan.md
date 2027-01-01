@@ -48,7 +48,7 @@ Erst wenn 5 bis 10 Shorts Daten geliefert haben. Dann wird das stärkste Thema z
 
 ## Ausbauplan
 
-1. Ab 5. Januar 2027: vier Shorts pro Woche, Dienstag, Donnerstag, Samstag und Sonntag um 17:00 Uhr. Montag und Mittwoch sind Pause. Gebaut wird jeweils am Vortag.
+1. Ab 3. Januar 2027: vier Shorts pro Woche, Dienstag, Donnerstag, Samstag und Sonntag um 17:00 Uhr. Montag und Mittwoch sind Pause. Gebaut wird jeweils am Vortag.
 2. 17. Januar: Auswertung. Danach Rhythmus nur nach Rücksprache ändern.
 3. Ende Januar: erstes langes Video zum stärksten Short-Thema, danach eins pro Woche.
 Grenze: höchstens 20 Veröffentlichungen je Kalendermonat (Gratis-Tarif des Planungstools).
