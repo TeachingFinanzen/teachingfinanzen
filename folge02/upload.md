@@ -1,7 +1,7 @@
 # Upload-Texte Folge 2
 
 ## Titel
-Konto: minus 1.000. Und dann klingelt es. #shorts
+Konto: minus 1.000. Und dann klingelt es.
 
 ## Beschreibung
 Was passiert, wenn du ein Jahr lang 1.000 € im Dispo bleibst? 27 Cent am Tag klingen harmlos. Nach einem Jahr sind es 96,90 €, und die 1.000 € Schulden sind alle noch da.
@@ -18,7 +18,7 @@ Quelle: Deutsche Bundesbank, MFI-Zinsstatistik, Oktober 2026 (Überziehungskredi
 
 Animiert, Stimme computergeneriert. Keine Anlageberatung.
 
-#dispo #finanzen #geld #waswärewenn
+#shorts #dispo #finanzen #geld
 
 ## Tags
 dispo, dispozinsen, überziehungskredit, konto im minus, schulden, zinsen, finanzen einfach erklärt, geld, was wäre wenn
