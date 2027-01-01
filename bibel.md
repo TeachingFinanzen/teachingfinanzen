@@ -70,6 +70,12 @@ Werkzeug: `folge02/bau/pausen.py` setzt die Pausen nach der Aufnahme. Danach imm
 
 Nach der A/B/C-Frage folgt immer ein gesprochener Satz wie „Schreib deinen Tipp in die Kommentare.“, mit sichtbarer Kommentarblase. Die Auflösung wird im Video nicht verraten.
 
+Ab Folge 3 kommt danach ein kurzer Abo-Satz, höchstens zwei Sekunden, immer mit einem Grund und passend zum Thema der Folge, zum Beispiel „Und abonnier, dann verpasst du Bons nächste Rechnung nicht.“ Jede Folge formuliert ihn neu. Der Like wird nicht gesprochen, sondern nur gezeigt, etwa als Daumen von Bon.
+
+Nie am Anfang oder mitten in der Geschichte um Abo oder Like bitten. Nichts versprechen, was nicht kommt. In der Beschreibung steht dazu eine Zeile: „Abonnier TeachingFinanzen für die nächste Rechnung.“
+
+Für Folge 3 (vergessene Abos) bietet sich an: „Und dieses Abo kostet wirklich nichts.“ mit Bon neben einem Abo-Knopf.
+
 ## Immer andere Zahlen
 
 Jede Folge nutzt soweit möglich andere Ausgangsbeträge, Ergebnisse und Antwortwerte als alle früheren. Vor dem Skript die Liste „Schon benutzte Beträge“ in `serienplan.md` lesen, danach ergänzen. Auch der richtige Buchstabe wechselt. Ausnahme: amtliche Werte wie Zinssätze oder Freigrenzen bleiben, wie sie sind.
