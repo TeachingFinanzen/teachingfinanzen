@@ -63,3 +63,7 @@ Pausen folgen dem Sinn, nicht dem Zufall der Stimme. Richtwerte (Stille in der T
 - Nie mitten in einem Laut schneiden. Geräusche liegen in der Pause, nicht auf dem Wort.
 
 Werkzeug: `folge02/bau/pausen.py` setzt die Pausen nach der Aufnahme. Danach immer messen (silencedetect) und per Spracherkennung gegenprüfen.
+
+## Schluss
+
+Nach der A/B/C-Frage folgt immer ein gesprochener Satz wie „Schreib deinen Tipp in die Kommentare.“, mit sichtbarer Kommentarblase. Die Auflösung wird im Video nicht verraten.

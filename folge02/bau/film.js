@@ -170,9 +170,16 @@ const zu = (y) => ({ ax1: 720 - (935 - 107) + 20, ay1: y - (1740 - 96 - 760 + 19
   F("#zeile" + k, { opacity: 1, scaleX: 0, svgOrigin: "120 0" }, { opacity: 1, scaleX: 1, duration: 0.24, ease: "power3.out" }, t); tl.to(kn, { [k]: 1, duration: 0.05 }, t); tl.to(kn, { [k]: 0, duration: 0.5 }, t + 0.45);
 });
 P(q, Object.assign({}, M.treu, { ax1: -50, ay1: 100, gx: -6, gy: 0, lid: 0.1, es: 1.5 }), W(10, 16), 0.35); tl.set(q, { zahn: 0 }, W(10, 16) + 0.05);
-const f0 = TK.cap[TK.cap.length - 1];
+const f0 = TK.f0;
+/* ---------- 11 Kommentarblase ---------- */
+S("#blase", { opacity: 0 });
+F("#blase", { opacity: 1, scale: 0, svgOrigin: "206 1520" }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(1.8)" }, V[11] - 0.05);
+tl.to("#blase", { scale: 1.05, duration: 0.14, yoyo: true, repeat: 1, ease: "sine.inOut" }, W(11, 5) + 0.1);
+for (let i = 0; i < 6; i++) { tl.set("#strich", { opacity: 0 }, V[11] + 0.7 + i * 0.6); tl.set("#strich", { opacity: 1 }, V[11] + 1.0 + i * 0.6); }
+P(q, Object.assign({}, M.triumph, { ax1: 690 - (935 - 107), ay1: 1385 - (1740 - 96 - 760 + 190), gx: -9, gy: 9, tilt: -4 }), V[11] - 0.05, 0.35, "back.out(1.5)"); tl.set(q, { zahn: 1 }, V[11]);
+P(q, { lid: 0, es: 1.5, bh: 18 }, f0 + 0.2, 0.3);
 ["A", "B", "C"].forEach((k, i) => [0, 1].forEach((r) => { const t = f0 + 0.1 + i * 0.35 + r * 1.3; if (t < D - 0.3) { tl.to(kn, { [k]: 1, duration: 0.06 }, t); tl.to(kn, { [k]: 0, duration: 0.25 }, t + 0.1); } }));
-P(q, { tilt: -8 }, f0 + 0.2, 0.5, "sine.inOut"); P(q, { bh: 20, tilt: 8 }, f0 + 1.1, 0.5, "sine.inOut"); P(q, { bh: 8, tilt: -2, L: 740 }, f0 + 2.0, 0.5, "sine.inOut");
+P(q, { tilt: -7 }, f0 + 0.2, 0.5, "sine.inOut"); P(q, { bh: 20, tilt: 2 }, f0 + 0.9, 0.5, "sine.inOut"); P(q, { bh: 8, tilt: -2, L: 740 }, f0 + 1.5, 0.4, "sine.inOut");
 /* ---------- reiner Zustand aus der Zeit ---------- */
 const hl = $("hudlabel"), hw = $("hudwert"), haus = $("haus"), kz = $("kalzahl"), fl = $("flap"), flo = document.querySelectorAll(".flocke"), wo = document.querySelectorAll(".wolke"), st = document.querySelectorAll(".stern"), sky = document.querySelectorAll(".sky"), dp = [$("dampf"), $("dampf2")];
 const zahl = (n, k) => { const s = Math.abs(n).toFixed(k).split("."); s[0] = s[0].replace(/\B(?=(\d{3})+$)/g, "."); return s.join(",") + " €"; };

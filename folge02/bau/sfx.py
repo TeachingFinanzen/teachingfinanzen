@@ -52,9 +52,9 @@ for i in range(18): bums(w(9,1)+(w(9,6)-w(9,1))*i/17+.11,.022+.001*i,230+i*12)
 bums(we(9,11)+.03,.07,90); whoosh(V['10']-.25,.5,.06)
 # 10 drei Klingeltöne, vor dem Buchstaben und leise
 for k,f in ((9,1047),(11,1175),(14,1320)): glocke(w(10,k)-(.25 if k==9 else .4),f,.028,.3)
-f0=T['cap'][-1]
+papier(V['11']-.05,.12,.05); f0=T['f0']
 for i,f in enumerate((1047,1175,1320)): glocke(f0+.1+i*.35,f,.06,.6)
-glocke(f0+1.95,1320,.04,.4); glocke(f0+2.15,1047,.045,.75)
+glocke(f0+1.3,1320,.04,.35); glocke(f0+1.47,1047,.045,.55)
 mix=mix[:int(D*SR)]
 raum=lp(rng.normal(size=len(mix)),320);raum=raum/raum.std()*.002;f=SR//4;raum[:f]*=np.linspace(0,1,f)
 mix=mix+raum; f=int(.12*SR); mix[-f:]*=np.linspace(1,0,f); mix=np.clip(mix,-.9,.9)

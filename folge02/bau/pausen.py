@@ -3,12 +3,12 @@ Ausgang: assets/roh/satzNN.wav und zeiten_roh.json (Aufnahmen ohne Korrektur). M
 import json,os,shutil,numpy as np,soundfile as sf
 R='../assets/roh/'
 if not os.path.exists(R):
-    os.makedirs(R); [shutil.copy(f'../assets/satz{i:02d}.wav',R) for i in range(1,11)]; shutil.copy('zeiten.json','zeiten_roh.json')
+    os.makedirs(R); [shutil.copy(f'../assets/satz{i:02d}.wav',R) for i in range(1,12)]; shutil.copy('zeiten.json','zeiten_roh.json')
 # Satz: {nach Wort Nr. (ab 1): Zielpause in Sekunden}
 P={1:{4:.38},2:{3:.45,9:.48},3:{7:.45},4:{7:.55},7:{5:.6,10:.6},8:{5:.5,9:.2},9:{4:.16,8:.2},
 10:{6:.5,9:.26,10:.2,11:.5,12:.2,13:.47,15:.2}}
 Z=json.load(open('zeiten_roh.json'))
-for i in range(1,11):
+for i in range(1,12):
     k=f'{i:02d}'; a,sr=sf.read(f'{R}satz{k}.wav'); W=Z[k]['woerter']; h=int(.005*sr)
     e=np.array([np.sqrt(np.mean(a[j:j+2*h]**2)) for j in range(0,len(a),h)]); still=e<10**(-38/20)
     for n in sorted(P.get(i,{}),reverse=True):

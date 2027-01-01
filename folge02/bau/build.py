@@ -1,13 +1,13 @@
 """Folge 2: baut index.html (und das Vorschaubild-Projekt) aus zeiten.json, film.js und bon.js."""
 import json, math, random, os, shutil
 Z=json.load(open('zeiten.json'))
-GAP={1:.5,2:.5,3:.5,4:.55,5:.55,6:.55,7:.7,8:.6,9:.6}
+GAP={1:.5,2:.5,3:.5,4:.55,5:.55,6:.55,7:.7,8:.6,9:.6,10:.65}
 V={};t=.1
-for i in range(1,11):
+for i in range(1,12):
     V[i]=round(t,3); t+=Z[f'{i:02d}']['dauer']+GAP.get(i,0)
 w=lambda i,n:round(V[i]+Z[f'{i:02d}']['woerter'][n][0],3)
 we=lambda i,n:round(V[i]+Z[f'{i:02d}']['woerter'][n][1],3)
-D=round(math.ceil((we(10,16)+3.0)*30)/30,3)
+D=round(math.ceil((we(11,5)+2.2)*30)/30,3)
 # (Zahl der gesprochenen Wörter, Text, hell?)
 CAP={1:[(4,'<i>Im Minus.</i>'),(3,'Und du schaust'),(3,'lieber <b>nicht hin.</b>')],
 2:[(3,'Da <b>klingelt</b> es.'),(3,'Vor der Tür'),(3,'steht der<br><b>Kassenbon.</b>'),(3,'Ab heute wohnt'),(3,'er <b>bei dir.</b>')],
@@ -18,7 +18,8 @@ CAP={1:[(4,'<i>Im Minus.</i>'),(3,'Und du schaust'),(3,'lieber <b>nicht hin.</b>
 7:[(3,'Nach einem<br><b>Jahr</b>'),(2,'<i>so viel!</i>'),(5,'Und deine<br><i>Schulden?</i>'),(3,'Die sind alle'),(2,'<i>noch da.</i>')],
 8:[(3,'Jetzt drehen wir'),(2,'es <b>um.</b>'),(4,'Mit Geld <b>im Plus</b>'),(2,'bekommst du'),(2,'im Schnitt'),(5,'nur <b>so viel</b><br>im Jahr.')],
 9:[(4,'Das <i>Minus</i><br>kostet also'),(2,'fast <i>18-mal</i>'),(2,'so viel,'),(4,'wie das <b>Plus</b><br>bringt.')],
-10:[(4,'Und bei <i>3.000 €</i>'),(2,'im Minus?'),(3,'Kostet ein Tag'),(2,'<b>A:</b> 27 Cent'),(2,'<b>B:</b> 53 Cent'),(4,'oder <b>C:</b><br>80 Cent?')]}
+10:[(4,'Und bei <i>3.000 €</i>'),(2,'im Minus?'),(3,'Kostet ein Tag'),(2,'<b>A:</b> 27 Cent'),(2,'<b>B:</b> 53 Cent'),(4,'oder <b>C:</b><br>80 Cent?')],
+11:[(3,'Schreib<br>deinen <b>Tipp</b>'),(3,'in die<br><b>Kommentare.</b>')]}
 caps=[]
 for i,l in CAP.items():
     n=0
@@ -28,7 +29,6 @@ caps[0][0]=0
 HELL=(round(w(8,1)+.38,3),round(V[9]-.03,3))   # Zeitraum mit hellem Hintergrund
 for c in caps:
     if HELL[0]-.2<=c[0]<HELL[1]-.3: c[2]=' hell'
-caps.append([round(we(10,16)+.3,3),'Was tippst du?<br><b>A, B oder C?</b>',''])
 C=''
 for k,(s,h,cl) in enumerate(caps):
     e=caps[k+1][0] if k+1<len(caps) else D
@@ -153,13 +153,13 @@ defs=f'''<defs><linearGradient id="nacht" x1="0" x2="0" y1="0" y2="1"><stop offs
 bild=f'''<div class="clip szene" id="buehne" data-start="0" data-duration="{D}" data-track-index="1"><svg viewBox="0 0 1080 1920">{defs}
 <g id="hn">{himmel_nacht()}</g><g id="ht"><rect width="1080" height="1920" fill="url(#tag)"/><circle cx="880" cy="1660" r="90" fill="#FFFFFF" opacity=".5"/><circle cx="880" cy="1660" r="62" fill="#FFFFFF"/>{wolke(250,1700,1.1)}{wolke(700,1830,1.3)}{wolke(60,1860,.9)}{wolke(960,1560,.7)}</g><g id="schnee">{schnee}</g>
 <g id="haus">{haus}</g><rect id="dunkel" width="1080" height="1920" fill="#05080D"/><g id="tagfig"><g id="bon2"></g>{offen}{''.join(coin('p%d'%k,'1',34,'#1E88D2','pcoin') for k in range(5))}</g>
-{''.join([coin('c0','20',42),coin('c1','5',34),coin('c2','2',28)])}{gebend}{fass}<rect id="kopfv" width="1080" height="720" fill="url(#kopfg)"/>{handyhand}{handy2}</svg></div>'''
+{''.join([coin('c0','20',42),coin('c1','5',34),coin('c2','2',28)])}{gebend}{fass}<rect id="kopfv" width="1080" height="720" fill="url(#kopfg)"/><g id="blase"><path d="M150 1292 H660 Q692 1292 692 1324 V1434 Q692 1466 660 1466 H270 L206 1524 L214 1466 H150 Q118 1466 118 1434 V1324 Q118 1292 150 1292Z" fill="{PAP}" stroke="{INK}" stroke-width="7" stroke-linejoin="round"/><circle cx="196" cy="1379" r="44" fill="#1E88D2"/><circle cx="196" cy="1366" r="15" fill="{PAP}"/><path d="M168 1404 Q196 1376 224 1404" fill="{PAP}"/><text x="262" y="1398" class="ab" font-size="56" fill="{INK}">Mein Tipp:</text><rect id="strich" x="612" y="1346" width="9" height="64" rx="3" fill="#1E88D2"/></g>{handyhand}{handy2}</svg></div>'''
 CSS=f'''*{{margin:0;padding:0;box-sizing:border-box}}
 html,body{{width:1080px;height:1920px;overflow:hidden;background:{INK}}}
 #root{{position:relative;width:1080px;height:1920px;overflow:hidden;background:{INK};font-family:"Inter"}}
 .szene{{position:absolute;inset:0;overflow:hidden;z-index:1}} .szene svg{{display:block;width:1080px;height:1920px}}
 .ab{{font-family:"Archivo Black";font-weight:400}} .in{{font-family:"Inter";font-weight:700}}'''
-T={'V':V,'D':D,'w':{i:[[w(i,n),we(i,n)] for n in range(len(Z[f'{i:02d}']['woerter']))] for i in V},'cap':[c[0] for c in caps],'hell':HELL}
+T={'V':V,'D':D,'w':{i:[[w(i,n),we(i,n)] for n in range(len(Z[f'{i:02d}']['woerter']))] for i in V},'cap':[c[0] for c in caps],'hell':HELL,'f0':round(we(11,5)+.15,3)}
 json.dump(T,open('takt.json','w'))
 bonjs=open('bon.js').read()
 js=bonjs+open('film.js').read().replace('/*TAKT*/',json.dumps(T,separators=(',',':')))

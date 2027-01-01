@@ -15,6 +15,7 @@ Gefühl: Scham und Verdrängung. Eigene Idee: Bon zieht als Mitbewohner ein und 
 | 8 | Jetzt drehen wir es um. Tausend Euro im Plus bringen dir im Schnitt gut fünf Euro im Jahr. | Raum kippt auf den Kopf, hell und blau, winziger Bon, ertappt | +5,40 € |
 | 9 | Das Minus kostet also fast achtzehnmal so viel, wie das Plus bringt. | Waage oder zwei Stapel: 96,90 € gegen 5,40 € | × 17,9 |
 | 10 | Und bei dreitausend Euro im Minus? Kostet ein Tag A: siebenundzwanzig, B: dreiundfünfzig, oder C: achtzig Cent? | Drei Klingelschilder A, B, C | ? Cent, Schilder A B C |
+| 11 | Schreib deinen Tipp in die Kommentare. | Kommentarblase „Mein Tipp:“ springt auf, Bon zeigt darauf | ? Cent, Schilder A B C |
 
 Auflösung: C. 3.000 € x 9,69 % : 365 = 0,80 € pro Tag.
 
