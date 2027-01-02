@@ -119,3 +119,8 @@ ffprobe -v error -show_entries format=duration -of csv=p=0 folge01/assets/satz01
 ## Lizenzprüfung Stimme (31.12.2026)
 - Piper „thorsten high“: NICHT für den Kanal verwenden. Feinjustiert aus lessac, deren Daten nur für Forschung freigegeben sind (cstr.ed.ac.uk, Blizzard 2013, Ziff. 1.1 und 3.2). Ob das auf abgeleitete Modelle durchschlägt, regelt der Text nicht.
 - Ersatz: Coqui „tts_models/de/thorsten/vits“, Lizenzangabe im Coqui-Modellverzeichnis Apache 2.0, Trainingsdaten Thorsten Dec2021 (CC0), restore_path leer. Skript: werkzeuge/stimme_frei.py, Bau: folge01/bau/stimme_frei.py, Umgebung /tmp/cq/ve (coqui-tts, torch, gruut[de]).
+
+## Nachtrag Folge 3 (02.01.2027)
+- coqui-tts 0.29 braucht das Extra `codec` (torchcodec), sonst bricht der Import ab. `einrichten.sh` ist angepasst.
+- Falsch gesprochene Wörter lassen sich in `folge03/bau/stimme_frei.py` auf Lautebene ersetzen (Beispiel: Streaming, Abos, stillschweigende).
+- Schnelle Vorschau: `index.html` mit Playwright öffnen und `__timelines.main.time(t)` setzen (`werkzeuge/vorschau.js`), deutlich schneller als ein Render.

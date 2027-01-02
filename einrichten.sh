@@ -11,7 +11,7 @@ if [ ! -d "$S/stimmen/coqui-thorsten-vits" ]; then
   mv /tmp/cq/m/tts_models--de--thorsten--vits "$S/stimmen/coqui-thorsten-vits"
 fi
 [ -x /tmp/cq/ve/bin/python ] || python3 -m venv /tmp/cq/ve
-/tmp/cq/ve/bin/pip install -q "coqui-tts[de]" torch torchaudio "gruut[de]" soundfile
+/tmp/cq/ve/bin/pip install -q "coqui-tts[codec]" torch torchaudio "gruut[de]" soundfile
 [ -x "$S/piper-venv/bin/python" ] || python3 -m venv "$S/piper-venv"
 "$S/piper-venv/bin/pip" install -q sherpa-onnx numpy
 if [ ! -d /tmp/asr/m/sherpa-onnx-whisper-small ]; then

@@ -8,7 +8,7 @@ Status "geprüft" heißt: Zahl mit Quelle belegt. Alles andere wird vor dem Bau 
 |---|---|---|---|---|
 | 1 | du 10.000 € fünf Jahre unters Bett legst? | 10.000 € unterm Bett. Niemand war dran. 1.797 € fehlen. | Kein Dieb, sondern Inflation: Die Scheine sind noch da, die Kaufkraft nicht | geprüft (Destatis, VPI 2020 bis 2025) |
 | 2 | du ein Jahr lang 1.500 € im Dispo bleibst? | Konto: minus 1.500. Und dann klingelt es. | Bon zieht ein und kassiert jeden Tag 40 Cent, nach einem Jahr 145,35 € | geprüft (Bundesbank, Oktober 2026) |
-| 3 | du alle Abos ein Jahr lang vergisst? | Probemonat. Gratis. Drei Jahre her. | Kleine Beträge stapeln sich zum großen | offen: Beispielpreise |
+| 3 | du einen Probemonat drei Jahre lang vergisst? | Probemonat: gratis. Drei Jahre her. 455 Euro weg. | Im Kino läuft ein Film für deinen leeren Platz, Bon reißt jeden Monat eine Karte ab: stillschweigende Verlängerung | geprüft (Finanztip November 2026, § 309 Nr. 9 BGB), Preis 12,99 € ist Annahme |
 | 4 | du das Handy "für 1 €" nimmst? | Handy: 1 Euro. Bon: 1,40 Meter. | Gesamtkosten Vertrag gegen Einzelkauf | offen: reales Beispiel |
 | 5 | du mit 20 statt mit 30 anfängst zu sparen? | Zehn Jahre später dran. Gleicher Betrag. | Zinseszins, mit klar genannter Annahme statt Versprechen | Rechnung mit Annahme |
 | 6 | du beim Tanken immer zur falschen Uhrzeit kommst? | Morgens getankt. Abends geärgert. | Preisspanne im Tagesverlauf | offen: Bundeskartellamt |
@@ -61,3 +61,4 @@ Grenze: höchstens 20 Veröffentlichungen je Kalendermonat (Gratis-Tarif des Pla
 
 - Folge 1: 10.000 €, 8.203 €, 1.797 €
 - Folge 2: 1.500 €, 3.500 €, 0,40 €, 11,95 €, 72,68 €, 145,35 €, 8,10 €; Antworten 40, 67, 93 Cent; Lösung C
+- Folge 3: 0,00 €, 12,99 €, 142,89 € (143), 454,65 € (455), 467,64 bis 506,61 €, 5 €, 19 %; Antworten 360, 180, 120 Euro; Lösung A
