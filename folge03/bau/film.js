@@ -34,17 +34,21 @@ F("#gratis", { rotation: -7, scale: 1.0 }, { rotation: 5, scale: 1.1, duration: 
 tl.to(H, { ax2: 100, duration: 0.2, yoyo: true, repeat: 5, ease: "sine.inOut" }, 0);
 P("#hh", { x: 110, y: 1260, rotation: 0 }, 0, W(1, 2), "power2.out");
 P(cam.saal, { s: 1.06 }, 0, W(1, 5), "none");
-const n1 = W(1, 2) + 0.05;
-P("#gratis", { x: 330, y: 1210, rotation: -10, scale: 0.85 }, n1, 0.4, "back.out(1.6)"); P("#hh", { rotation: -6 }, n1 + 0.3, 0.2);
+const n1 = W(1, 2) - 0.05;
+S("#ghint", { scaleX: 0 });
+P("#gratis", { x: 330, y: 1210, rotation: -10, scale: 0.95 }, n1, 0.4, "back.out(1.6)"); P("#hh", { rotation: -6 }, n1 + 0.3, 0.2);
 P(H, { ax1: -30, ay1: 90 }, n1 + 0.3, 0.3);
-const n2 = W(1, 5) - 0.1;
-P("#hh,#gratis", { y: "+=1700", rotation: -24 }, n2, 0.5, "power2.in");
-P(H, Object.assign({}, M.gemuet, { bh: 14 }), n2, 0.3); P(H, { ax2: 40, ay2: 100 }, n2, 0.3);
-P(cam.saal, { s: 1.16, y: 1000, x: 600 }, n2, V[2] - n2, "power1.inOut");
-P(H, { tilt: 8 }, W(1, 8), 0.3); P(H, { bh: 24, bs: 10, lid: 0.3 }, W(1, 8), 0.2);
+/* Die Karte dreht sich in deiner Hand um: 455 € */
+const n2 = W(1, 7) - 0.18;
+P(H, Object.assign({}, M.gemuet, { bh: 14 }), W(1, 4) - 0.1, 0.25); P(H, { ax2: 40, ay2: 100 }, W(1, 4) - 0.1, 0.3);
+P("#gratis", { y: 1150, scale: 1.2, rotation: 0 }, n2 - 0.1, 0.35); P("#gvorn", { scaleX: 0 }, n2, 0.14, "power2.in"); P("#ghint", { scaleX: 1 }, n2 + 0.14, 0.24, "back.out(1.8)");
+P(H, Object.assign({}, M.triumph, { ax2: 60, ay2: -120 }), n2 + 0.05, 0.25);
+tl.to(cam.saal, { ruck: 11, duration: 0.05, yoyo: true, repeat: 7 }, n2 + 0.2); P(cam.saal, { s: 1.13, y: 985, x: 560 }, n2, V[2] - n2, "power1.inOut");
+tl.to("#gratis", { rotation: 4, duration: 0.14, yoyo: true, repeat: 3, ease: "sine.inOut" }, W(1, 9));
+P("#hh,#gratis", { y: "+=1700", rotation: -24 }, V[2] - 0.12, 0.5, "power2.in");
 /* ---------- 2 Der leere Platz ---------- */
 P(H, { y: 2500 }, V[2] + 0.1, 0.8, "power2.in"); tl.set(H, { op: 0 }, V[2] + 0.9); P(cam.saal, { s: 1, x: 540, y: 960 }, V[2], 1.0);
-const n3 = W(2, 7) - 0.35;
+const n3 = W(2, 9) - 0.35;
 tl.set("#schild", { opacity: 1 }, n3); F("#schild", { y: -60 }, { y: 0, duration: 0.5, ease: "bounce.out" }, n3);
 P(cam.saal, { s: 1.5, x: 530, y: 1370 }, n3, 0.75, "power3.inOut"); P("#spot", { opacity: 1 }, n3 + 0.3, 0.3); P("#netz", { opacity: 1 }, n3 + 0.35, 0.3);
 tl.set("#spinne", { opacity: 1, x: 620, y: 1040 }, n3); P("#spinne", { y: 1330 }, n3 + 0.3, 0.9, "back.out(1.4)");
@@ -123,18 +127,18 @@ P(Ab, { x: 880, L: 440, w: 200 }, W(9, 5), 0.5); P("#brief", { x: 350, y: 1560, 
 const c10 = wechsel(V[10] - 0.42, "rekl"), R = O.R, re = cam.rekl;
 S("#zeileA,#zeileB,#zeileC,#abo,#blase", { opacity: 0 }); Object.assign(re, { s: 1, x: 540, y: 960 });
 Object.assign(R, ziel(R, 1, 780, 800)); tl.to(R, { ay1: "+=40", duration: 0.3, yoyo: true, repeat: 5, ease: "sine.inOut" }, c10);
-P(re, { s: 1.05, x: 500, y: 980 }, c10, 2.6, "none"); P(re, { s: 1, x: 540, y: 960 }, W(10, 13) - 0.3, 0.3);
-P(R, M.treu, W(10, 7), 0.25); tl.set(R, { zahn: 0 }, W(10, 7)); P(R, { tilt: -6 }, W(10, 9), 0.4);
+P(re, { s: 1.05, x: 500, y: 980 }, c10, 2.6, "none"); P(re, { s: 1, x: 540, y: 960 }, W(10, 12) - 0.3, 0.3);
+P(R, M.treu, W(10, 9), 0.25); tl.set(R, { zahn: 0 }, W(10, 9)); P(R, { tilt: -6 }, W(10, 10), 0.4);
 S(".dk", { scale: 0 }); S("#jahre", { opacity: 0 });
-[0, 1, 2].forEach((k) => F("#dk" + k, { scale: 0 }, { scale: 1, duration: 0.28, ease: "back.out(2)" }, W(10, 1) + k * 0.22));
-tl.to(".dk", { rotation: 8, duration: 0.2, yoyo: true, repeat: 3, ease: "sine.inOut", stagger: 0.05 }, W(10, 5));
-F("#jahre", { opacity: 1, scale: 0, svgOrigin: "445 1100" }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2)" }, W(10, 10)); P("#drei", { opacity: 0 }, W(10, 13) - 0.35, 0.2);
+[0, 1, 2].forEach((k) => F("#dk" + k, { scale: 0 }, { scale: 1, duration: 0.28, ease: "back.out(2)" }, W(10, 3) + k * 0.18));
+tl.to(".dk", { rotation: 8, duration: 0.2, yoyo: true, repeat: 3, ease: "sine.inOut", stagger: 0.05 }, W(10, 7));
+F("#jahre", { opacity: 1, scale: 0, svgOrigin: "445 1100" }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2)" }, W(10, 9)); P("#drei", { opacity: 0 }, W(10, 12) - 0.35, 0.2);
 const RZ = neu({ x: 945, y: 1640, w: 224, L: 690 });
-[["A", 13, 813, M.gemuet], ["B", 15, 976, M.satt], ["C", 18, 1139, M.triumph]].forEach(([k, n, y, m]) => {
+[["A", 12, 813, M.gemuet], ["B", 14, 976, M.satt], ["C", 17, 1139, M.triumph]].forEach(([k, n, y, m]) => {
   const t = W(10, n) - 0.08; P(R, Object.assign({}, m, ziel(RZ, 1, 745, y), { gx: -9, gy: (y - 976) / 20 }), t - 0.25, 0.25);
   F("#zeile" + k, { opacity: 1, scaleY: 0, svgOrigin: "445 " + y }, { opacity: 1, scaleY: 1, duration: 0.26, ease: "back.out(1.6)" }, t);
 });
-P(R, Object.assign({}, M.treu, { ax1: -50, ay1: 100, gx: -6, gy: 0, es: 1.5 }), WE(10, 20) - 0.1, 0.3); tl.set(R, { zahn: 0 }, WE(10, 20));
+P(R, Object.assign({}, M.treu, { ax1: -50, ay1: 100, gx: -6, gy: 0, es: 1.5 }), WE(10, 19) - 0.1, 0.3); tl.set(R, { zahn: 0 }, WE(10, 19));
 /* ---------- 11 Kommentarblase ---------- */
 F("#blase", { opacity: 1, scale: 0, svgOrigin: "206 1520" }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(1.8)" }, V[11] - 0.05);
 tl.to("#blase", { scale: 1.05, duration: 0.14, yoyo: true, repeat: 1, ease: "sine.inOut" }, W(11, 5) + 0.1);
@@ -159,9 +163,9 @@ const BL = "#8FD3FF", RO = "#FF4D4D", setT = (e, s) => { if (e.textContent !== s
 const PR = 12.99;
 function hud(t) {
   let l, s, f = RO;
-  if (t < W(1, 5)) { l = "Probemonat"; s = "0,00 €"; f = BL; }
-  else if (t < V[2]) { l = "Probemonat, 3 Jahre her"; s = "0,00 €"; f = BL; }
-  else if (t < c4) { l = "Seitdem abgebucht"; s = "? €"; }
+  if (t < V[2]) { l = "Gratis-Probemonat (Beispiel)"; s = zahl(35 * PR); }
+  else if (t < c3) { l = "In drei Jahren abgebucht"; s = zahl(35 * PR); }
+  else if (t < c4) { l = "Wer hat das abgebucht?"; s = zahl(35 * PR); }
   else if (t < k5) { l = "Abgebucht im 2. Monat"; s = zahl(t < r4 ? 0 : PR); }
   else if (t < k6) { l = "Nach " + Math.floor(g.monat) + " Monaten"; s = zahl((Math.floor(g.monat) - 1) * PR); }
   else if (t < c6) { l = "Nach " + Math.floor(g.monat) + " Monaten"; s = zahl((Math.floor(g.monat) - 1) * PR); }
@@ -188,7 +192,7 @@ function bildzustand(t) {
   setT(abt, t > tip + 0.1 ? "Abonniert ✓" : "Abonnieren");
 }
 const haupt = gsap.timeline({ paused: true }), uhr = { t: 0 };
-[W(2, 11), r4 + 0.05, e6, W(6, 9), W(10, 8)].forEach((t) => tl.fromTo("#hudwert", { x: 0 }, { x: 10, duration: 0.045, yoyo: true, repeat: 5, ease: "none", immediateRender: false }, t));
+[n2 + 0.2, W(2, 13), r4 + 0.05, e6, W(6, 9), W(10, 2)].forEach((t) => tl.fromTo("#hudwert", { x: 0 }, { x: 10, duration: 0.045, yoyo: true, repeat: 5, ease: "none", immediateRender: false }, t));
 TK.cap.forEach((t, i) => { if (i) tl.fromTo("#capin" + i, { scale: 0.9, transformOrigin: "0% 50%" }, { scale: 1, duration: 0.12, ease: "power2.out" }, t); });
 haupt.add(tl, 0);
 haupt.to(uhr, { t: D, duration: D, ease: "none", onUpdate: () => { hud(uhr.t); bildzustand(uhr.t); } }, 0);

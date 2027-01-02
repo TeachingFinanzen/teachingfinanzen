@@ -29,7 +29,7 @@ def klack(t,g=.02): papier(t,.03,g)
 c=lambda k:V[str(k)]
 wisch=lambda t:whoosh(t,.5,.06)
 # 1 und 2 Saal
-papier(w(1,2)+.3,.12,.035); whoosh(w(1,5)-.15,.45,.045); whoosh(w(2,7)-.4,.55,.06); bums(we(2,11)+.05,.1,80)
+papier(w(1,2)+.3,.1,.03); papier(we(1,6),.1,.04); bums(we(1,9)+.08,.12,80); whoosh(c(2)-.2,.45,.045); whoosh(w(2,9)-.4,.55,.06); bums(we(2,13)+.05,.1,80)
 # 3 Plakate: Stempel sitzt direkt vor dem Wort
 wisch(c(3)-.4); stempel(w(3,4)-.02-.06,.13); whoosh(w(3,5)-.3,.4,.045); stempel(w(3,9)-.08,.13)
 # 4 Abreißen
@@ -52,7 +52,7 @@ while t<c(9)-.3: klack(t,.011); t+=.083
 wisch(c(9)-.38); glocke(we(9,3)+.0,880,.03,.5); whoosh(w(9,3)+.15,.5,.04)
 # 10 Leuchtreklame
 wisch(c(10)-.42)
-for k,f in ((13,1047),(15,1175),(18,1320)): glocke(w(10,k)-.24,f,.016,.25)
+for k,f in ((12,1047),(14,1175),(17,1320)): glocke(w(10,k)-.24,f,.016,.25)
 papier(c(11)-.05,.12,.05)
 # 12 Klick und Schlussklang
 klack(w(12,2)+.15,.05); z=we(12,5)

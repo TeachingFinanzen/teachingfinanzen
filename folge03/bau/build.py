@@ -1,16 +1,16 @@
 """Folge 3: baut index.html (und das Vorschaubild-Projekt) aus zeiten.json, film.js und bon.js. Schauplatz: ein leeres Kino."""
 import json, math, random, os, shutil
 Z=json.load(open('zeiten.json')); N=12
-GAP={1:.45,2:.5,3:.5,4:.45,5:.45,6:.5,7:.5,8:.5,9:.55,10:.55,11:.5}
+GAP={1:.45,2:.45,3:.45,4:.45,5:.4,6:.45,7:.45,8:.45,9:.5,10:.5,11:.45}
 V={};t=.1
 for i in range(1,N+1):
     V[i]=round(t,3); t+=Z[f'{i:02d}']['dauer']+GAP.get(i,0)
 w=lambda i,n:round(V[i]+Z[f'{i:02d}']['woerter'][n][0],3)
 we=lambda i,n:round(V[i]+Z[f'{i:02d}']['woerter'][n][1],3)
-D=round(math.ceil((we(12,5)+1.05)*30)/30,3)
+D=round(math.ceil((we(12,5)+1.0)*30)/30,3)
 # (Zahl der gesprochenen Wörter, Text)
-CAP={1:[(3,'Ein <b>Probemonat</b>'),(2,'für <b>null Euro.</b>'),(3,'Das war vor'),(2,'<i>drei Jahren.</i>')],
-2:[(4,'Seitdem läuft<br>der Film'),(3,'<b>nur für dich.</b>'),(3,'Aber dein Platz'),(2,'ist <i>leer.</i>')],
+CAP={1:[(4,'Dieser Probemonat<br>war <b>gratis.</b>'),(3,'Er hat dich'),(3,'<i>455 Euro</i><br>gekostet.')],
+2:[(3,'Seit <b>drei Jahren</b>'),(3,'läuft der Film'),(3,'<b>nur für dich.</b>'),(3,'Aber dein Platz'),(2,'ist <i>leer.</i>')],
 3:[(4,'War das<br>ein <b>Hacker?</b>'),(1,'<i>Nein.</i>'),(4,'Wurde es<br>heimlich <b>teurer?</b>'),(2,'<i>Auch nicht.</i>')],
 4:[(4,'Es war der<br><b>Kassenzettel.</b>'),(4,'Jeden Monat<br>reißt er'),(3,'eine <b>Karte ab.</b>')],
 5:[(3,'Nach einem<br><b>Jahr</b>'),(2,'sind es'),(2,'<i>so viel.</i>')],
@@ -18,7 +18,7 @@ CAP={1:[(3,'Ein <b>Probemonat</b>'),(2,'für <b>null Euro.</b>'),(3,'Das war vor
 7:[(4,'Fast <b>jeder fünfte</b><br>Haushalt'),(3,'zahlt für<br><b>Streaming,</b>'),(4,'das gerade<br><i>niemand nutzt.</i>')],
 8:[(3,'Das nennt man'),(2,'<b class="k">stillschweigende</b><br><b>Verlängerung.</b>'),(3,'Du sagst <b>nichts,</b>'),(4,'also läuft es<br><i>weiter.</i>')],
 9:[(4,'Nach der ersten<br>Laufzeit'),(4,'kommst du<br>aber meist'),(5,'mit <b>einem Monat</b><br>Frist heraus.')],
-10:[(3,'Und <b>drei Abos</b>'),(4,'für je <b>5 Euro?</b>'),(3,'Was kosten sie'),(3,'in <b>zwei Jahren?</b>'),(2,'<b>A:</b> 360 Euro'),(2,'<b>B:</b> 180 Euro'),(4,'oder <b>C:</b><br>120 Euro?')],
+10:[(3,'Und was kosten'),(2,'<b>drei Abos</b>'),(4,'für je <b>5 Euro</b>'),(3,'in <b>zwei Jahren?</b>'),(2,'<b>A:</b> 360 Euro'),(2,'<b>B:</b> 180 Euro'),(4,'oder <b>C:</b><br>120 Euro?')],
 11:[(3,'Schreib<br>deinen <b>Tipp</b>'),(3,'in die<br><b>Kommentare.</b>')],
 12:[(3,'Und <b>dieses Abo</b>'),(3,'kostet wirklich<br><b>nichts.</b>')]}
 caps=[]
@@ -137,7 +137,7 @@ defs=f'''<defs><linearGradient id="lein" x1="0" x2="0" y1="0" y2="1"><stop offse
 <linearGradient id="licht" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#D9F0FE"/><stop offset="1" stop-color="{BLAU}"/></linearGradient><linearGradient id="kegel" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="{BLAU}" stop-opacity=".6"/><stop offset="1" stop-color="{BLAU}" stop-opacity="0"/></linearGradient>
 <linearGradient id="kopfg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="{INK}" stop-opacity=".3"/><stop offset=".85" stop-color="{INK}" stop-opacity=".62"/><stop offset="1" stop-color="{INK}" stop-opacity="0"/></linearGradient><clipPath id="pl2"><rect x="450" y="720" width="340" height="456"/></clipPath></defs>'''
 bild=f'''<div class="clip szene" id="buehne" data-start="0" data-duration="{D}" data-track-index="1"><svg viewBox="0 0 1080 1920">{defs}
-{saal}{foyer}{kasse}{strasse}{vorf}{ausg}{rekl}<rect id="kopfv" width="1080" height="700" fill="url(#kopfg)"/><g id="hh"><g transform="scale(-1 1)">{hand}</g></g><g id="gratis">{karte('gk','GRATIS',430,200,'',66)}</g><g id="popc">{popcorn(1.25)}</g>{wisch}</svg></div>'''
+{saal}{foyer}{kasse}{strasse}{vorf}{ausg}{rekl}<rect id="kopfv" width="1080" height="700" fill="url(#kopfg)"/><g id="hh"><g transform="scale(-1 1)">{hand}</g></g><g id="gratis"><g id="gvorn">{karte('gk','GRATIS',430,200,'',66)}</g><g id="ghint">{karte('gk2','455 €',430,200,'',76).replace('font-size="76" fill="'+INK,'font-size="76" fill="#C81E1E').replace('#1E88D2',ROT)}</g></g><g id="popc">{popcorn(1.25)}</g>{wisch}</svg></div>'''
 CSS=f'''*{{margin:0;padding:0;box-sizing:border-box}}
 html,body{{width:1080px;height:1920px;overflow:hidden;background:{INK}}}
 #root{{position:relative;width:1080px;height:1920px;overflow:hidden;background:{INK};font-family:"Inter"}}
@@ -163,7 +163,7 @@ open('../index.html','w').write(f'''<!doctype html>
 </style></head><body>
 <div id="root" data-composition-id="main" data-start="0" data-duration="{D}" data-width="1080" data-height="1920">
 {bild}
-<div id="hud" class="clip" data-start="0" data-duration="{D}" data-track-index="10"><div id="hudlabel">Probemonat</div><div id="hudwert">0,00 €</div></div>
+<div id="hud" class="clip" data-start="0" data-duration="{D}" data-track-index="10"><div id="hudlabel">Gratis-Probemonat (Beispiel)</div><div id="hudwert">454,65 €</div></div>
 {C}{A}</div>
 <script>
 {js}

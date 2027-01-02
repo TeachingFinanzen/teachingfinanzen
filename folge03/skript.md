@@ -5,16 +5,16 @@ Gefühl: das mulmige „Habe ich das eigentlich gekündigt?“. Eigene Idee: Im 
 
 | # | Satz | Bild | HUD |
 |---|---|---|---|
-| 1 | Ein Probemonat für null Euro. Das war vor drei Jahren. | Kinosaal, Bon reicht einer Hand eine Gratis-Karte | 0,00 € |
-| 2 | Seitdem läuft der Film nur für dich. Aber dein Platz ist leer. | Fahrt auf den reservierten Platz, Spinnennetz | ? € |
-| 3 | War das ein Hacker? Nein. Wurde es heimlich teurer? Auch nicht. | Zwei Filmplakate, Stempel NEIN | ? € |
+| 1 | Dieser Probemonat war gratis. Er hat dich vierhundertfünfundfünfzig Euro gekostet. | Kinosaal, Gratis-Karte in der Hand, sie dreht sich um: 455 € | 454,65 € |
+| 2 | Seit drei Jahren läuft der Film nur für dich. Aber dein Platz ist leer. | Fahrt auf den reservierten Platz, Spinnennetz | 454,65 € |
+| 3 | War das ein Hacker? Nein. Wurde es heimlich teurer? Auch nicht. | Zwei Filmplakate, Stempel NEIN | 454,65 € |
 | 4 | Es war der Kassenzettel. Jeden Monat reißt er eine Karte ab. | Kasse, Bon zerreißt eine Karte | 12,99 € |
 | 5 | Nach einem Jahr sind es hundertdreiundvierzig Euro. | Karten fallen, Kalender zählt | 142,89 € |
 | 6 | Nach drei Jahren vierhundertfünfundfünfzig. Und du hast keinen einzigen Film gesehen. | Kartenhaufen, dann Bon mit Popcorn auf deinem Platz | 454,65 € |
 | 7 | Fast jeder fünfte Haushalt zahlt für Streaming, das gerade niemand nutzt. | Fünf Häuser, in einem schaut nur Bon | 19 % |
 | 8 | Das nennt man stillschweigende Verlängerung. Du sagst nichts, also läuft es weiter. | Projektor, endloser Filmstreifen „+1 Monat“ | 467,64 € und weiter |
 | 9 | Nach der ersten Laufzeit kommst du aber meist mit einem Monat Frist heraus. | Ausgangstür geht auf, Kündigung in der Hand | 1 Monat |
-| 10 | Und drei Abos für je fünf Euro? Was kosten sie in zwei Jahren? A: dreihundertsechzig, B: hundertachtzig, oder C: hundertzwanzig Euro? | Leuchtreklame A B C | ? € |
+| 10 | Und was kosten drei Abos für je fünf Euro in zwei Jahren? A: dreihundertsechzig, B: hundertachtzig, oder C: hundertzwanzig Euro? | Leuchtreklame A B C | ? € |
 | 11 | Schreib deinen Tipp in die Kommentare. | Kommentarblase | ? € |
 | 12 | Und dieses Abo kostet wirklich nichts. | Abo-Knopf, Daumen (nur gezeigt) | 0,00 € |
 
@@ -28,5 +28,6 @@ Auflösung: A. 3 x 5 € x 24 Monate = 360 €.
 - Gilt für Verträge ab 1. März 2022 (Art. 229 § 60 EGBGB): https://www.gesetze-im-internet.de/bgbeg/art_229__60.html Ausnahmen gibt es, etwa Versicherungen, deshalb „meist“.
 
 ## Umsetzung
+- Einstieg am 02.01.2027 geändert: Verlust und Widerspruch stehen ab Bild 0. Anlass: Folge 1 wurde von 52,9 % weggewischt. Vergleichswert für die Auswertung.
 - Lautschrift nur für die Stimme: „Ah“, „Beh“, „Zeh“. „Streaming“, „Abos“ und „stillschweigende“ werden in stimme_frei.py auf Lautebene korrigiert.
 - Szenenwechsel: durchziehender Filmstreifen. Alle Szenen in build.py, Bewegung in film.js.

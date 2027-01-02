@@ -5,8 +5,8 @@ R='../assets/roh/'
 if not os.path.exists(R):
     os.makedirs(R); [shutil.copy(f'../assets/satz{i:02d}.wav',R) for i in range(1,13)]; shutil.copy('zeiten.json','zeiten_roh.json')
 # Satz: {nach Wort Nr. (ab 1): Zielpause in Sekunden}
-P={1:{5:.38},2:{7:.42},3:{4:.42,5:.45,9:.5},4:{4:.42},6:{4:.55},7:{7:.16},8:{5:.5,8:.18},
-10:{7:.5,13:.55,14:.2,15:.5,16:.2,17:.48,19:.2}}
+P={1:{4:.35},2:{9:.42},3:{4:.42,5:.45,9:.5},4:{4:.42},6:{4:.55},7:{7:.16},8:{5:.5,8:.18},
+10:{12:.55,13:.2,14:.5,15:.2,16:.48,18:.2}}
 Z=json.load(open('zeiten_roh.json'))
 for i in range(1,13):
     k=f'{i:02d}'; a,sr=sf.read(f'{R}satz{k}.wav'); W=Z[k]['woerter']; h=int(.005*sr)
